@@ -6,8 +6,8 @@
 <br>
 <!--escrito con duration-->
 <div align="center">
-  <a href="https://github.com/12CUY">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=12CUY&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true"/>
+  <a href="https://github.com/morales-593">
+  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=morales-593&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true"/>
   <br>
 </div>
 <!--imagenes de lenguajes-->
